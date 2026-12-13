@@ -1,0 +1,48 @@
+name: Update stats
+# Daily: archive clone/view traffic for every public repository the stats app is installed on,
+# then commit the history, README table and badges. Skips until the app is configured (README).
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+jobs:
+  update:
+    if: vars.STATS_APP_CLIENT_ID != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # commit the updated history to this repository
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      # A one-hour, read-only GitHub App token. The traffic API requires Administration: read;
+      # a personal access token is never used.
+      - name: Get stats token
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.STATS_APP_CLIENT_ID }}
+          private-key: ${{ secrets.STATS_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          permission-administration: read
+          permission-metadata: read
+      - name: Collect and render
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: python scripts/update.py
+      - name: Commit changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data badges README.md
+          if git diff --cached --quiet; then echo 'No changes'; exit 0; fi
+          git commit -m "Update stats $(date -u +%Y-%m-%d)"
+          git push
