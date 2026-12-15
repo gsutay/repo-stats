@@ -53,15 +53,21 @@
       "uniques": 0
     },
     "2026-12-13": {
-      "count": 0,
-      "uniques": 0
+      "count": 37,
+      "uniques": 19
     }
   },
   "clones_14d": {
-    "count": 0,
-    "uniques": 0
+    "count": 37,
+    "uniques": 19
   },
-  "referrers": [],
+  "referrers": [
+    {
+      "count": 6,
+      "referrer": "github.com",
+      "uniques": 1
+    }
+  ],
   "snapshots": {
     "2026-12-13": {
       "forks": 0,
@@ -69,6 +75,13 @@
       "release_downloads": 0,
       "stars": 0,
       "watchers": 0
+    },
+    "2026-12-15": {
+      "forks": 0,
+      "open_issues": 0,
+      "release_downloads": 0,
+      "stars": 1,
+      "watchers": 1
     }
   },
   "views": {
@@ -125,12 +138,12 @@
       "uniques": 0
     },
     "2026-12-13": {
-      "count": 0,
-      "uniques": 0
+      "count": 6,
+      "uniques": 1
     }
   },
   "views_14d": {
-    "count": 0,
-    "uniques": 0
+    "count": 6,
+    "uniques": 1
   }
 }
