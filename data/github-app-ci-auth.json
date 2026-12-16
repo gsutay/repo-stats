@@ -55,11 +55,19 @@
     "2026-12-13": {
       "count": 45,
       "uniques": 18
+    },
+    "2026-12-14": {
+      "count": 4,
+      "uniques": 4
+    },
+    "2026-12-15": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones_14d": {
-    "count": 45,
-    "uniques": 18
+    "count": 50,
+    "uniques": 23
   },
   "referrers": [],
   "snapshots": {
@@ -139,6 +147,14 @@
       "uniques": 0
     },
     "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
       "count": 0,
       "uniques": 0
     }
