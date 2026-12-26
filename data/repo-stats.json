@@ -99,11 +99,15 @@
     "2026-12-24": {
       "count": 14,
       "uniques": 8
+    },
+    "2026-12-25": {
+      "count": 12,
+      "uniques": 7
     }
   },
   "clones_14d": {
-    "count": 234,
-    "uniques": 103
+    "count": 246,
+    "uniques": 108
   },
   "referrers": [
     {
@@ -191,6 +195,13 @@
       "watchers": 1
     },
     "2026-12-25": {
+      "forks": 0,
+      "open_issues": 0,
+      "release_downloads": 0,
+      "stars": 1,
+      "watchers": 1
+    },
+    "2026-12-26": {
       "forks": 0,
       "open_issues": 0,
       "release_downloads": 0,
@@ -296,6 +307,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
       "count": 0,
       "uniques": 0
     }
