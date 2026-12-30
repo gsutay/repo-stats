@@ -16,24 +16,24 @@ daily workflow here archives it, so the history below keeps growing. It authenti
 
 <!-- STATS:START -->
 
-_Last updated 2026-12-29 (UTC). Updated daily by [a workflow](.github/workflows/update.yml)._
+_Last updated 2026-12-30 (UTC). Updated daily by [a workflow](.github/workflows/update.yml)._
 
 | Repository | ⭐ Stars | 🍴 Forks | ⬇️ Release downloads | Clones (14 days / all time) | Views (14 days / all time) | Unique visitors (14 days) | Tracked since |
 |---|--:|--:|--:|--:|--:|--:|---|
-| [detect-secrets-enterprise](https://github.com/gsutay/detect-secrets-enterprise) | 1 | 0 | 9 | 21 / 81 | 4 / 6 | 3 | 2026-11-30 |
-| [gh-cli-oauth-setup](https://github.com/gsutay/gh-cli-oauth-setup) | 1 | 0 | 10 | 16 / 63 | 3 / 3 | 3 | 2026-11-30 |
-| [github-app-ci-auth](https://github.com/gsutay/github-app-ci-auth) | 1 | 0 | 0 | 26 / 75 | 2 / 2 | 2 | 2026-11-30 |
-| [repo-stats](https://github.com/gsutay/repo-stats) | 1 | 0 | 0 | 275 / 315 | 7 / 13 | 1 | 2026-11-30 |
-| **All** | **4** | **0** | **19** | **338 / 534** | **16 / 24** | **9** | |
+| [detect-secrets-enterprise](https://github.com/gsutay/detect-secrets-enterprise) | 1 | 0 | 9 | 20 / 81 | 4 / 6 | 3 | 2026-11-30 |
+| [gh-cli-oauth-setup](https://github.com/gsutay/gh-cli-oauth-setup) | 1 | 0 | 10 | 15 / 65 | 3 / 3 | 3 | 2026-11-30 |
+| [github-app-ci-auth](https://github.com/gsutay/github-app-ci-auth) | 1 | 0 | 0 | 26 / 76 | 2 / 2 | 2 | 2026-11-30 |
+| [repo-stats](https://github.com/gsutay/repo-stats) | 1 | 0 | 0 | 270 / 332 | 7 / 13 | 1 | 2026-11-30 |
+| **All** | **4** | **0** | **19** | **331 / 554** | **16 / 24** | **9** | |
 
 ### Daily views and clones, last 30 days (all repositories)
 
 ```mermaid
 xychart-beta
-  x-axis ["11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29"]
+  x-axis ["12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30"]
   y-axis "count" 0 --> 181
-  bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 1, 0, 5, 0, 0, 0, 4, 1, 1, 0, 0, 0, 3, 1, 1, 0]
-  line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 181, 15, 27, 32, 32, 21, 23, 16, 21, 19, 26, 16, 12, 18, 49, 26, 0]
+  bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 1, 0, 5, 0, 0, 0, 4, 1, 1, 0, 0, 0, 3, 1, 1, 0, 0]
+  line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 181, 15, 27, 32, 32, 21, 23, 16, 21, 19, 26, 16, 12, 18, 49, 26, 20, 0]
 ```
 
 Bars: views. Line: clones.
