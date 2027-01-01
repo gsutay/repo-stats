@@ -123,11 +123,15 @@
     "2026-12-30": {
       "count": 12,
       "uniques": 7
+    },
+    "2026-12-31": {
+      "count": 13,
+      "uniques": 7
     }
   },
   "clones_14d": {
-    "count": 255,
-    "uniques": 105
+    "count": 241,
+    "uniques": 98
   },
   "referrers": [
     {
@@ -262,6 +266,13 @@
       "release_downloads": 0,
       "stars": 1,
       "watchers": 1
+    },
+    "2027-01-01": {
+      "forks": 0,
+      "open_issues": 1,
+      "release_downloads": 0,
+      "stars": 1,
+      "watchers": 1
     }
   },
   "views": {
@@ -386,6 +397,10 @@
       "uniques": 0
     },
     "2026-12-30": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-31": {
       "count": 0,
       "uniques": 0
     }
